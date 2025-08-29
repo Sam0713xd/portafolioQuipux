@@ -1,0 +1,50 @@
+import styled from "styled-components";
+import Container from "./Container";
+
+const Nav = styled.nav`
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  padding: 1rem 0;
+`;
+
+const NavLinks = styled.ul`
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+`;
+
+const NavItem = styled.li`
+  a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+`;
+
+const Navbar = () => {
+  return (
+    <Nav>
+      <Container>
+        <div style={{ display: "flex", justifyContent: "space-between" }}>
+          <h2>Simon Rodriguez</h2>
+          <NavLinks>
+            <NavItem><a href="#experience">Experiencia</a></NavItem>
+            <NavItem><a href="#education">Educación</a></NavItem>
+            <NavItem><a href="#skills">Habilidades</a></NavItem>
+            <NavItem><a href="#projects">Proyectos</a></NavItem>
+            <NavItem><a href="#contact">Contacto</a></NavItem>
+          </NavLinks>
+        </div>
+      </Container>
+    </Nav>
+  );
+};
+
+export default Navbar;
